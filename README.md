@@ -32,7 +32,7 @@ I'm currently open to full-time roles and internships in AI/ML, data science, or
 | Project | Description | Tech |
 |---|---|---|
 | [HeyyBot](https://github.com/Nikhilvijai/Heyy_Bot.git) | Mentel Health intructor through telegram | Python, aiogram|
-| [ATS_analyzer](https://github.com/Nikhilvijai/Ats_score_analyzer) | Ats score analyzer using rag architecture | Python, LangChain, streamlit|
+| [ATS_analyzer](https://github.com/Nikhilvijai/Ats_score_analyzer) | Ats score analyzer using rag architecture | Python, LangChain, Flask, chromaDB, LangGraph|
 | [Hand Calc](https://github.com/Nikhilvijai/Hand_Calc) | Gesture-based calculator using computer vision | Python, OpenCV |
 | [LSTM Next Word](https://github.com/Nikhilvijai/LSTM_nextWord) | Next-word prediction model trained with LSTM networks | Python, Jupyter, Streamlit |
 

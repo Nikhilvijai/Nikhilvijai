@@ -31,12 +31,16 @@ I'm currently open to full-time roles and internships in AI/ML, data science, or
 
 | Project | Description | Tech |
 |---|---|---|
-| [LSTM Next Word](https://github.com/Nikhilvijai/LSTM_nextWord) | Next-word prediction model trained with LSTM networks | Python, Jupyter, Streamlit |
-| [Hand Calc](https://github.com/Nikhilvijai/Hand_Calc) | Gesture-based calculator using computer vision | Python, OpenCV |
 | [HeyyBot](https://github.com/Nikhilvijai/Heyy_Bot.git) | Mentel Health intructor through telegram | Python, aiogram|
-| [ArecaAI](https://github.com/Nikhilvijai/project_prAI) | Location-aware app that recommends native plants using your coordinates | Python, LangChain, Gemini, Streamlit |
+| [ATS_analyzer](https://github.com/Nikhilvijai/Ats_score_analyzer) | Ats score analyzer using rag architecture | Python, LangChain, streamlit|
+| [Hand Calc](https://github.com/Nikhilvijai/Hand_Calc) | Gesture-based calculator using computer vision | Python, OpenCV |
+| [LSTM Next Word](https://github.com/Nikhilvijai/LSTM_nextWord) | Next-word prediction model trained with LSTM networks | Python, Jupyter, Streamlit |
 
 ---
+
+### Works
+- currently working on an depth analyzer for repositories. successfully calculated the cyclometric and cognitive complexity of python files from repositories along   with git churns for efficiency of the code.[depth_anlyzer](https://github.com/Nikhilvijai/AI_Technical_Depth_Analyzer)
+- completed a research on TPU gen with report.
 
 ### Currently
 
